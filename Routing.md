@@ -15,7 +15,7 @@
 public function add($method, $endpoint, $callable, $name = null, $needToken = null, $needRole = [], $params = [], $bodies = [])
 ```
 
-## Parameters of this function
+## Parameters of this function :
 
 |    Num       |     Param name      |                                Description                                |                     Example                       | Require |
 |--------------|---------------------|---------------------------------------------------------------------------|---------------------------------------------------|---------|
