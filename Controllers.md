@@ -1,6 +1,7 @@
 ## How to create Controller ?
 Create a controller class like Article and create the méthodes what you want:
 ```php
+<?php
 namespace Controllers;
 
 class Article extends Controller {
