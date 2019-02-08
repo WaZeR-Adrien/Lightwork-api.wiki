@@ -4,6 +4,7 @@ You can easier upload files with the File class.
 - The signature of the constructor is :
 
 ```php
+/**
  * @param array $file
  * @param int $size in Byte
  * @param array $extensions
