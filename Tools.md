@@ -8,7 +8,7 @@ You can easier upload files with the File class.
  * @param array $file
  * @param int $size in Byte
  * @param array $extensions
- * @param array $dim in pixel
+ * @param array $dim [width, height]
  * @param string $dir
  */
 public function __construct($file, $size, $extensions, $dim, $dir)
