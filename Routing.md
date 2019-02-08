@@ -26,7 +26,7 @@ public function add($method, $endpoint, $callable, $name = null, $needToken = nu
 | 5            | Need token          | If the user requiert a token to call the route                            | $router->add(..., true, ...)                      | No      |
 | 6            | Need role           | The role(s) required to call the route                                    | $router->add(..., [">" => 2, "<=" => 4], ...)     | No      |
 | 7            | Parameters          | The parameters in the URL                                                 | $router->add(..., ["id" => Int], ...)             | No      |
-| 8            | Body                | The body sent by POST, PUT...                                             | $router->add(..., ["*password" => "String"], ...) | No      |
+| 8            | Bodies              | The body sent by POST, PUT...                                             | $router->add(..., ["*password" => "String"], ...) | No      |
 
 ## Examples :
 
