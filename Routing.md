@@ -24,7 +24,7 @@ public function add($method, $endpoint, $callable, $name = null, $needToken = nu
 | 3            | Callable            | The name of the controller followed by a slash and method (function) name | $router->add(..., "User#getAll", ...)             | Yes     |
 | 4            | Name                | The name / title of the route which will be in the documentation          | $router->add(..., "Get list of Users", ...)       | Yes     |
 | 5            | Need token          | If the user requiert a token to call the route                            | $router->add(..., true, ...)                      | No      |
-| 6            | Role(s) required    | The role(s) required to call the route                                    | $router->add(..., [">" => 2, "<=" => 4], ...)     | No      |
+| 6            | Need role           | The role(s) required to call the route                                    | $router->add(..., [">" => 2, "<=" => 4], ...)     | No      |
 | 7            | Parameters          | The parameters in the URL                                                 | $router->add(..., ["id" => Int], ...)             | No      |
 | 8            | Body                | The body sent by POST, PUT...                                             | $router->add(..., ["*password" => "String"], ...) | No      |
 
