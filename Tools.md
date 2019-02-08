@@ -1,3 +1,14 @@
+## Captcha
+Don't forget to fill the config before calling the Captcha class. This class allows you to check if the code of response of the captcha is valid. You must use the static method check() :
+
+```php
+if (Captcha::check($request->getBodies()->codeCaptcha) {
+    // Success ...
+} else {
+    // Error ...
+}
+```
+
 ## Features of Utils :
 - `public static createToken($withIp = true)` realize a random token, with or without ip hashed (sha1)
 ```php
