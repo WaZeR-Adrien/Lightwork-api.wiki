@@ -14,5 +14,5 @@ You must use the static method getAll() :
 
 ```php
 // Get all logs
-$logs = Logs::getAll();
+$logs = Log::getAll();
 ```
