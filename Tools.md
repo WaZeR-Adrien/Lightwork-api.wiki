@@ -1,3 +1,39 @@
+## File
+You can easier upload files with the File class.
+
+- The signature of the constructor is :
+
+```php
+ * @param array $file
+ * @param int $size in Byte
+ * @param array $extensions
+ * @param array $dim in pixel
+ * @param string $dir
+ */
+public function __construct($file, $size, $extensions, $dim, $dir)
+```
+
+-  To upload a file create a new instance of File and use the upload() method :
+ 
+```php
+// Create new file
+$file = new File($request->getFiles()->picture, 2000000, ["JPG", "PNG", "GIF"], [2000, 2000], "pictures/profile");
+
+// If there is no error, $upload contain the name of the file uploaded
+// Else $upload contain an array of errors
+$upload = $file->upload();
+
+// Set the result of the upload in data of the response
+$response->setData($upload);
+
+// File is uploaded
+if (empty($upload["error"]) {
+    return $response->render("S_PO001")->toJson();
+} else {
+    return $response->render("ERROR CODE HERE LIKE E_...")->toJson();
+}
+```
+
 ## Captcha
 Don't forget to fill the config before calling the Captcha class. This class allows you to check if the code of response of the captcha is valid. You must use the static method check() :
 
