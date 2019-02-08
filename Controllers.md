@@ -17,4 +17,4 @@ class Article extends Controller {
 }
 ```
 
-The parameters $request and $response are required. For more information you can check the [Request](https://github.com/WaZeR-Adrien/Lightwork-api/wiki/Request) and [Response] (https://github.com/WaZeR-Adrien/Lightwork-api/wiki/Response) documentation. 
+The parameters $request and $response are required. For more information you can check the [Request](https://github.com/WaZeR-Adrien/Lightwork-api/wiki/Request) and [Response](https://github.com/WaZeR-Adrien/Lightwork-api/wiki/Response) documentation. 
