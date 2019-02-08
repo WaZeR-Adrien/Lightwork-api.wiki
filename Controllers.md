@@ -4,13 +4,13 @@ Create a controller class like Article and create the méthodes what you want:
 class Article {
 
     public static function remove(Request $request, Response $response)
-{
-    $article = new Article($request->getParams()->id);
+    {
+        $article = new Article($request->getParams()->id);
 
-    $article->remove();
+        $article->remove();
 
-    return $response->render('S_D001')->toJson();
-} 
+        return $response->render('S_D001')->toJson();
+    } 
 
 }
 ```
