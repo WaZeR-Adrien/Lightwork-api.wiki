@@ -9,10 +9,8 @@ $log = new Log($code, $key, $date, $status, $method, $endpoint, $ip);
 $log->save();
 ```
 
-## How to get all logs ?
-You must use the static method getAll() :
-
-```php
-// Get all logs
-$logs = Log::getAll();
-```
+## How to get logs ?
+- `public static function getAll()` : get all logs
+- `public static function getByMethod()` : get logs by method
+- `public static function getByDate()` : get logs by date
+- `public static function getByMethodAndDate()` : get logs by method and by date
