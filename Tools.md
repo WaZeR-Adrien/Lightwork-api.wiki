@@ -1,3 +1,5 @@
+All detailed classes here are positioned in /kernel/Tools
+
 ## File
 You can easier upload files with the File class.
 
@@ -14,7 +16,7 @@ You can easier upload files with the File class.
 public function __construct($file, $size, $extensions, $dim, $dir)
 ```
 
--  To upload a file create a new instance of File and use the upload() method :
+-  To upload a file, you must create a new instance of File and use the upload() method :
  
 ```php
 // Create new file
@@ -33,6 +35,53 @@ if (empty($upload["error"]) {
 } else {
     return $response->render("ERROR CODE HERE LIKE E_...")->toJson();
 }
+```
+
+## Mail
+You can easier send a mail with the Mail class.
+
+- The signature of the constructor is :
+
+```php
+/**
+ * @param array $from
+ * @param array $to
+ * @param array $reply
+ * @param $subject
+ * @param $body
+ * @param null $altbody
+ */
+public function __construct($from = [], $to = [], $reply = [], $subject, $body, $altbody = null)
+```
+
+-  To send a mail, you must create a new instance of Mail and use the send() method :
+ 
+```php
+// Create new mail
+$mail= new Mail([
+    "email" => "my@email.com",
+    "name" => "Foo"
+], [
+    [
+        "email" => "user1@email.com",
+        "name" => "User1"
+    ],[
+        "email" => "user3@email.com",
+        "name" => "User2"
+    ],[
+        "email" => "user3@email.com",
+        "name" => "User3"
+    ]
+], [
+    "email" => "my@email.com",
+    "name" => "Foo"
+], "Information", "My information with <strong>HTML</strong>", "My information without HTML");
+
+// Send the mail
+$mail->send();
+
+// Mail sent
+return $response->render("S_PO001")->toJson();
 ```
 
 ## Captcha
