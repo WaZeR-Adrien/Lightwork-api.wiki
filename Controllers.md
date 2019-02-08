@@ -3,7 +3,7 @@ Create a controller class like Article and create the méthodes what you want:
 ```php
 namespace Controllers;
 
-class Article extends Controllers {
+class Article extends Controller {
 
     public static function remove(Request $request, Response $response)
     {
