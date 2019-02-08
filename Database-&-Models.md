@@ -10,7 +10,7 @@ $generatorFiles->run();
 ```
 
 ## How to use the models ?
-It's realy simple to use the Models. For example, you have a User model and you need to get all users :
+It's realy simple to use the models. The models extends the Database class so you can use all methods in the Database class. For example, you have a User model and you need to get all users :
 
 ```php
 $users = User::getAll();
