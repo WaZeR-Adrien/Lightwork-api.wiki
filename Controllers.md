@@ -1,7 +1,9 @@
 ## How to create Controller ?
 Create a controller class like Article and create the méthodes what you want:
 ```php
-class Article {
+namespace Controllers;
+
+class Article extends Controllers {
 
     public static function remove(Request $request, Response $response)
     {
